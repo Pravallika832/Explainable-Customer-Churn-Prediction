@@ -2,13 +2,11 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-try:
-    model = joblib.load("churn_model.pkl")
-    scaler = joblib.load("scaler.pkl")
-    st.success("Model loaded successfully!")
-except Exception as e:
-    st.error(e)
-    st.stop()
+
+
+#model = joblib.load("new_churn_model.pkl")
+model = joblib.load("test.pkl")
+scaler = joblib.load("new_scaler.pkl")
 # Title
 st.title("🏦 Explainable Customer Churn Prediction System")
 st.write("AI-Powered Customer Retention Analytics")
