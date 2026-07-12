@@ -1,19 +1,25 @@
-# 🏦 Explainable Customer Churn Prediction System
+# 🏦 Explainable Bank Customer Churn Prediction System
 
-## 📌 Project Overview
+## 🚀 Live Application
 
-The Explainable Customer Churn Prediction System is a machine learning application that predicts whether a bank customer is likely to leave the bank. In addition to the prediction, the system provides an explanation of the factors influencing the decision, helping businesses identify customers at risk and improve customer retention strategies.
+🌐 **Live App:** https://explainable-churn-prediction.onrender.com/
 
 ---
 
-## 🚀 Features
+## 📌 Project Overview
 
-* Predicts customer churn using Machine Learning
-* Interactive Streamlit web application
-* User-friendly input form
-* Displays churn probability
-* Provides explainable predictions
-* Trained using the Bank Customer Churn dataset
+The **Explainable Bank Customer Churn Prediction System** is an end-to-end machine learning application that predicts whether a bank customer is likely to leave the bank. The system not only provides churn predictions but also explains the factors influencing each prediction using **SHAP (SHapley Additive exPlanations)**, enabling better decision-making and improving customer retention strategies.
+
+---
+
+## ✨ Features
+
+* Predicts whether a bank customer is likely to churn.
+* Interactive and user-friendly Streamlit web application.
+* Displays the probability of customer churn.
+* Provides prediction explanations using SHAP.
+* Performs real-time predictions based on user inputs.
+* Trained on the Bank Customer Churn dataset.
 
 ---
 
@@ -24,36 +30,46 @@ The Explainable Customer Churn Prediction System is a machine learning applicati
 * Pandas
 * NumPy
 * Scikit-learn
+* Gradient Boosting Classifier
+* SHAP (Explainable AI)
 * Joblib
-* SHAP
 * Matplotlib
 * Imbalanced-learn (SMOTE)
 
 ---
 
-## 🤖 Machine Learning Model
-
-**Algorithm:** Gradient Boosting Classifier
+## 🤖 Machine Learning Pipeline
 
 ### Data Preprocessing
 
-* Handled categorical variables
-* Feature scaling using StandardScaler
-* Applied SMOTE to balance the training dataset
-* Train-Test Split
+* Handled missing and categorical values.
+* Encoded categorical features.
+* Applied **StandardScaler** for feature scaling.
+* Used **SMOTE** to balance the training dataset.
+* Performed Train-Test Split for model evaluation.
+
+### Model
+
+* **Algorithm:** Gradient Boosting Classifier
+
+### Explainability
+
+* **SHAP (SHapley Additive exPlanations)** is used to explain the contribution of each feature to the model's predictions, making the results transparent and interpretable.
 
 ---
 
 ## 📊 Model Performance
 
-* **Accuracy:** 81%
+| Metric   | Value   |
+| -------- | ------- |
+| Accuracy | **81%** |
 
 ---
 
-## 📁 Project Structure
+## 📂 Project Structure
 
-```
-ChurnPrediction/
+```text
+Explainable-Bank-Customer-Churn-Prediction/
 │── app.py
 │── churn_model.pkl
 │── scaler.pkl
@@ -65,23 +81,29 @@ ChurnPrediction/
 
 ---
 
-## ▶️ How to Run the Project
+## ▶️ Installation
 
-1. Clone the repository
+### 1. Clone the Repository
 
-```
+```bash
 git clone <repository-url>
 ```
 
-2. Install dependencies
+### 2. Navigate to the Project Folder
 
+```bash
+cd Explainable-Bank-Customer-Churn-Prediction
 ```
+
+### 3. Install Dependencies
+
+```bash
 pip install -r requirements.txt
 ```
 
-3. Run the Streamlit application
+### 4. Run the Application
 
-```
+```bash
 streamlit run app.py
 ```
 
@@ -89,20 +111,32 @@ streamlit run app.py
 
 ## 📂 Dataset
 
-Dataset: Churn_Modelling.csv
+* **Dataset:** Bank Customer Churn Dataset (`Churn_Modelling.csv`)
+* The dataset contains customer demographic and banking information used to predict customer churn.
 
 ---
 
 ## 🎯 Future Improvements
 
-* Deploy the application online
-* Improve model performance
-* Add more explainability features
-* Integrate a database for customer records
+* Improve prediction accuracy using advanced ensemble models.
+* Add support for batch predictions.
+* Integrate a database to manage customer records.
+* Implement user authentication.
+* Add downloadable prediction reports.
+* Deploy using Docker and cloud services for scalability.
 
 ---
 
 ## 👩‍💻 Author
 
-Pravallika Chitturi
+**Pravallika Chitturi**
 
+Computer Science Engineering Student
+
+Passionate about Machine Learning
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, please consider giving it a **⭐ Star** on GitHub.
